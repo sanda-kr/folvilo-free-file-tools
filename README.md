@@ -1,112 +1,32 @@
-# Folvilo — free browser-based file tools (폴빌로)
+# 폴빌로(Folvilo) — 설치·업로드 없는 무료 사무용 파일 도구
 
-**Website: https://folvilo.vercel.app/**
+**바로가기: https://folvilo.vercel.app/ko/**
 
-Folvilo is a free collection of file tools that run entirely in your web browser. Merge and split PDFs, edit Word, Excel, PowerPoint and Korean HWP/HWPX documents, compress and convert images, open Outlook MSG/PST files and more — **without uploading your files to a server** and without creating an account.
+한글 프로그램이 없는 PC에서 HWP 파일을 열어야 할 때, 제출 용량 때문에 PDF·사진을 줄여야 할 때, 엑셀에서 CSV 한글이 깨질 때.
+폴빌로는 이런 사무 작업을 **프로그램 설치, 회원가입, 파일 업로드 없이** 브라우저에서 처리하는 무료 도구입니다.
 
-> Folvilo (folvilo.vercel.app) is not affiliated with other businesses that use a similar name or the folvilo.com domain.
+- **파일이 서버로 올라가지 않습니다** — WebAssembly로 내 PC 브라우저 안에서 처리합니다.
+- **설치·가입 없음** — 회사 PC처럼 프로그램 설치가 어려운 환경에서도 바로 씁니다.
+- **한국 사무 형식 지원** — 한글 HWP·HWPX 편집·변환, Outlook MSG, EUC-KR CSV.
 
-## Why Folvilo
+> 폴빌로(folvilo.vercel.app)는 비슷한 이름을 쓰는 다른 업체나 folvilo.com과 관계가 없습니다.
 
-- **No upload** — processing happens locally in the browser (WebAssembly and Web Workers). Files never leave your device.
-- **No account, free** — open a tool and start.
-- **Formats others skip** — Korean HWP/HWPX, Japanese JustSystems JTD and DocuWorks XDW, Outlook PST/OST/MSG, CAD DXF, layered PSD.
-- **Available in** English, 한국어, Español, Português, 日本語, with previews in Français, Deutsch, Italiano, Bahasa Indonesia, Tiếng Việt, हिन्दी and 简体中文.
+## 자주 쓰는 작업
 
-| Language | Home |
+| 이럴 때 | 도구 |
 |---|---|
-| English | https://folvilo.vercel.app/en/ |
-| 한국어 | https://folvilo.vercel.app/ko/ |
-| Español | https://folvilo.vercel.app/es/ |
-| Português | https://folvilo.vercel.app/pt/ |
-| 日本語 | https://folvilo.vercel.app/ja/ |
+| 한글 프로그램 없이 HWP 열고 고치기 | [한글 HWP·HWPX 편집](https://folvilo.vercel.app/ko/tools/edit-hwp/) |
+| 한글 파일을 PDF로 제출 | [HWP → PDF 변환](https://folvilo.vercel.app/ko/tools/hwp-pdf/) |
+| PDF를 한글 문서로 편집 | [PDF → HWP 변환](https://folvilo.vercel.app/ko/tools/pdf-to-hwp/) |
+| hwpx를 hwp로 (또는 반대로) | [HWP ↔ HWPX 변환](https://folvilo.vercel.app/ko/tools/hwp-convert/) |
+| 여러 PDF를 하나로 | [PDF 합치기](https://folvilo.vercel.app/ko/tools/merge-pdf/) |
+| 메일 첨부·제출 용량 맞추기 | [PDF 용량 줄이기](https://folvilo.vercel.app/ko/tools/compress-pdf/) · [PDF 목표 용량 맞추기](https://folvilo.vercel.app/ko/tools/pdf-target-size/) |
+| 증명사진·서류 사진 100KB 이하 | [사진 원하는 용량으로 줄이기](https://folvilo.vercel.app/ko/tools/image-to-size/) |
+| 엑셀에서 CSV 한글 깨짐 | [CSV UTF-8 변환](https://folvilo.vercel.app/ko/tools/fix-csv/) |
+| Outlook .msg 메일 파일 열기 | [MSG 파일 열기](https://folvilo.vercel.app/ko/tools/msg-viewer/) |
+| PDF를 워드·엑셀로 | [PDF → Word](https://folvilo.vercel.app/ko/tools/pdf-to-docx/) · [PDF → Excel](https://folvilo.vercel.app/ko/tools/pdf-to-xlsx/) |
 
-## Tools (English)
-
-- [Merge PDF](https://folvilo.vercel.app/en/tools/merge-pdf/) — Bring several PDFs together, in your order.
-- [Split & extract PDF](https://folvilo.vercel.app/en/tools/split-pdf/) — Keep the pages you need.
-- [Rotate PDF](https://folvilo.vercel.app/en/tools/rotate-pdf/) — Make sideways pages easy to read again.
-- [Reorder PDF](https://folvilo.vercel.app/en/tools/organize-pdf/) — Put every page in the right place.
-- [Delete PDF pages](https://folvilo.vercel.app/en/tools/delete-pdf-pages/) — Remove blank pages and the bits you don’t need.
-- [Images to PDF](https://folvilo.vercel.app/en/tools/images-to-pdf/) — Turn photos and scans into one tidy document.
-- [PDF to images](https://folvilo.vercel.app/en/tools/pdf-to-images/) — Export each page as a crisp JPG or PNG.
-- [Compress scanned PDF](https://folvilo.vercel.app/en/tools/compress-pdf/) — Make image-heavy PDFs easier to send.
-- [Inspect PDF](https://folvilo.vercel.app/en/tools/pdf-info/) — See page sizes and document details at a glance.
-- [Watermark PDF](https://folvilo.vercel.app/en/tools/watermark-pdf/) — Add a light text watermark to every page.
-- [Number PDF pages](https://folvilo.vercel.app/en/tools/number-pdf-pages/) — Give long documents a little more order.
-- [Convert images](https://folvilo.vercel.app/en/tools/convert-images/) — Switch between JPG, PNG and WebP in a batch.
-- [Resize images](https://folvilo.vercel.app/en/tools/resize-images/) — The right dimensions for your next task.
-- [Compress images](https://folvilo.vercel.app/en/tools/compress-images/) — Lighter images, ready for your next email.
-- [Image to target size](https://folvilo.vercel.app/en/tools/image-to-size/) — Get under an upload limit without the guesswork.
-- [Crop images](https://folvilo.vercel.app/en/tools/crop-images/) — Keep the part that matters.
-- [Rotate & flip images](https://folvilo.vercel.app/en/tools/rotate-images/) — A fresh perspective in just a click.
-- [Remove image metadata](https://folvilo.vercel.app/en/tools/strip-image-metadata/) — Share the picture, without the hidden details.
-- [Inspect images](https://folvilo.vercel.app/en/tools/image-info/) — Check dimensions, format and file size.
-- [Convert spreadsheets](https://folvilo.vercel.app/en/tools/convert-table/) — Move between CSV, JSON and Excel with confidence.
-- [Fix CSV encoding](https://folvilo.vercel.app/en/tools/fix-csv/) — Readable text, whichever system it came from.
-- [Format JSON](https://folvilo.vercel.app/en/tools/json-format/) — Turn a wall of JSON into something readable.
-- [Create ZIP](https://folvilo.vercel.app/en/tools/create-zip/) — Bundle everything into one easy download.
-- [Extract ZIP](https://folvilo.vercel.app/en/tools/extract-zip/) — Open a ZIP and get straight to your files.
-- [Word to text](https://folvilo.vercel.app/en/tools/docx-to-text/) — Clean text from your Word document.
-- [HWPX to text](https://folvilo.vercel.app/en/tools/hwpx-to-text/) — Read Korean document text without installing an app.
-- [Open EML email](https://folvilo.vercel.app/en/tools/eml-viewer/) — Read an email export and save what you need.
-- [Make a QR code](https://folvilo.vercel.app/en/tools/qr-code/) — A useful little shortcut to a link or message.
-- [Tidy up text](https://folvilo.vercel.app/en/tools/text-case/) — Clean spacing or change the case in seconds.
-- [Edit PDF](https://folvilo.vercel.app/en/tools/edit-pdf/) — Rewrite text, add images, draw signatures and arrange PDF pages.
-- [Protect PDF](https://folvilo.vercel.app/en/tools/protect-pdf/) — Add and verify an AES-256 opening password.
-- [Unlock PDF](https://folvilo.vercel.app/en/tools/unlock-pdf/) — Remove encryption using a password you already know.
-- [Optimize PDF without rasterizing](https://folvilo.vercel.app/en/tools/optimize-pdf/) — Optimize PDF structure and optionally recompress supported photos while keeping selectable text.
-- [PDF to target KB](https://folvilo.vercel.app/en/tools/pdf-target-size/) — Use size presets or a custom byte range and verify the saved PDF.
-- [Inspect PDF fonts](https://folvilo.vercel.app/en/tools/pdf-font-check/) — Inspect font embedding, ToUnicode maps and Type 3 fonts.
-- [PDF text to Word](https://folvilo.vercel.app/en/tools/pdf-to-docx/) — Turn selectable PDF text into editable Word paragraphs.
-- [PDF text to Excel](https://folvilo.vercel.app/en/tools/pdf-to-xlsx/) — Group selectable text into rows and cells, one sheet per page.
-- [PDF to HWPX](https://folvilo.vercel.app/en/tools/pdf-to-hwpx/) — Reconstruct PDF content as a locally editable HWPX document.
-- [PDF to HWP](https://folvilo.vercel.app/en/tools/pdf-to-hwp/) — Create and reopen an editable binary HWP document locally.
-- [PDF vectors to DXF](https://folvilo.vercel.app/en/tools/pdf-to-dxf/) — Export native lines, curves and optional text as page-by-page DXF.
-- [Split PDF into ranges](https://folvilo.vercel.app/en/tools/split-pdf-ranges/) — Save each page group as its own PDF, including overlapping groups.
-- [More image formats](https://folvilo.vercel.app/en/tools/advanced-image-convert/) — Convert HEIC, BMP, GIF, TIFF and supported AVIF alongside your everyday images.
-- [HEIC to JPG, PNG or WebP](https://folvilo.vercel.app/en/tools/heic-convert/) — Decode HEIC locally with WebAssembly and download a standard image.
-- [Prepare a signature image](https://folvilo.vercel.app/en/tools/signature-image/) — Trim white margins, add padding, and verify exact dimensions and a byte range.
-- [Remove a solid-color background](https://folvilo.vercel.app/en/tools/remove-background-color/) — Make a chosen background color transparent, with an edge-connected mode.
-- [Photo metadata and source clues](https://folvilo.vercel.app/en/tools/photo-metadata/) — Read available EXIF, GPS, IPTC and XMP fields and calculate a local SHA-256 hash.
-- [Inspect and preview local fonts](https://folvilo.vercel.app/en/tools/font-inspector/) — Search names in your TTF/OTF files and export a vector preview of your text.
-- [Wi-Fi, contact and message QR](https://folvilo.vercel.app/en/tools/qr-form/) — Build static QR codes for Wi-Fi, vCard, email, SMS, links and text.
-- [QR poster maker](https://folvilo.vercel.app/en/tools/qr-poster/) — Create a printable QR sign with a title, instructions and your colors.
-- [Remove background on your device](https://folvilo.vercel.app/en/tools/remove-background/) — Estimate the main foreground with a local U²-Net-p model and export a transparent image.
-- [PSD image editor](https://folvilo.vercel.app/en/tools/psd-layer-tools/) — Edit images on a full canvas with layers, masks, text, brushes and undo; save PSD or export PNG/JPEG.
-- [Images to layered PSD](https://folvilo.vercel.app/en/tools/create-layered-psd/) — Place each selected image on its own raster layer in a real PSD document.
-- [Vector canvas editor](https://folvilo.vercel.app/en/tools/svg-editor/) — Draw and edit paths, shapes, text, layers and artboards; open SVG, PDF-compatible AI, EPS and PDF.
-- [Open ZIP, RAR, 7Z & TAR](https://folvilo.vercel.app/en/tools/extract-archive/) — List or extract archive contents and repack them as ZIP.
-- [HWP ↔ HWPX](https://folvilo.vercel.app/en/tools/hwp-convert/) — Convert Hangul documents and reopen the result to compare text.
-- [HWP / HWPX to PDF](https://folvilo.vercel.app/en/tools/hwp-pdf/) — Render Hangul document pages as a PDF in your browser.
-- [Extract HWP / HWPX text](https://folvilo.vercel.app/en/tools/hwp-text/) — Read document text without uploading the file.
-- [Repack HWP / HWPX](https://folvilo.vercel.app/en/tools/compress-hwp/) — Resave document structure and keep the original when it is smaller.
-- [Image OCR · five languages](https://folvilo.vercel.app/en/tools/multilingual-ocr/) — Extract text or create a searchable PDF with local language models.
-- [CAD & 3D viewer](https://folvilo.vercel.app/en/tools/cad-viewer/) — Explore drawings and solid 3D models in a full-window viewer with sheets, layers, zoom and selection.
-- [DWG / DXF to PDF](https://folvilo.vercel.app/en/tools/cad-to-pdf/) — Render supported 2D drawing sheets to PDF.
-- [Office document metadata](https://folvilo.vercel.app/en/tools/office-metadata/) — Inspect or clear DOCX, XLSX and PPTX document properties.
-- [Chat export viewer](https://folvilo.vercel.app/en/tools/chat-viewer/) — Read supported chat exports, filter messages and inspect participant activity.
-- [Photo report PDF](https://folvilo.vercel.app/en/tools/photo-report/) — Arrange ordered photos with captions on A4 report pages.
-- [Word document editor](https://folvilo.vercel.app/en/tools/edit-docx/) — Open or create DOCX documents, edit text, formatting, tables and local pictures, and save a new Word file.
-- [PowerPoint slide editor](https://folvilo.vercel.app/en/tools/edit-pptx/) — Edit PPTX on a slide canvas: change text and formatting, move objects, add pictures and tables, and arrange slides.
-- [Excel spreadsheet editor](https://folvilo.vercel.app/en/tools/edit-xlsx/) — Open or create XLSX workbooks and edit cells, formulas, styles, merged cells, rows, columns and sheets in a browser grid.
-- [Hangul HWP / HWPX editor](https://folvilo.vercel.app/en/tools/edit-hwp/) — Open or create Hangul documents, edit pages, text, formatting, tables and pictures, then download native HWP or HWPX.
-- [Ichitaro JTD editor](https://folvilo.vercel.app/en/tools/edit-jtd/) — Open or create JTD documents, edit text, styles and tables, and export JTD, DOCX, HTML, Markdown or TXT.
-- [DocuWorks XDW / XBD editor](https://folvilo.vercel.app/en/tools/edit-xdw/) — View pages, reorder/insert/delete/rotate pages, place annotations and date stamps, manage binders and export XDW or PDF.
-- [Read MSG email](https://folvilo.vercel.app/en/tools/msg-viewer/) — Read Outlook email text, search a batch and export embedded files.
-- [MSG to text PDF](https://folvilo.vercel.app/en/tools/msg-to-pdf/) — Make a searchable text report from supported Outlook emails.
-- [Read MBOX mailbox](https://folvilo.vercel.app/en/tools/mbox-viewer/) — Browse Gmail Takeout labels and mailbox messages; search and save selected mail.
-- [Read EMLX email](https://folvilo.vercel.app/en/tools/emlx-viewer/) — Browse Apple Mail files and folders, including EMLX inside ZIP.
-- [Read PST archive](https://folvilo.vercel.app/en/tools/pst-viewer/) — Browse Outlook PST folder trees, read messages and export selected mail.
-- [Read OST archive](https://folvilo.vercel.app/en/tools/ost-viewer/) — Browse supported Outlook OST cache folders and mail without signing in.
-- [Compact archive](https://folvilo.vercel.app/en/tools/compact-archive/) — Create an .fva archive, optionally encrypt its files and names, or list and extract a supported archive locally.
-- [Find a font from an image](https://folvilo.vercel.app/en/tools/image-font-finder/) — Compare a text image with four free fonts and your own TTF/OTF candidates, entirely on your device.
-- [Browse and preview fonts](https://folvilo.vercel.app/en/tools/font-catalog/) — Filter four free fonts, preview your own text, and add local TTF/OTF files to compare.
-- [AI text cleanup](https://folvilo.vercel.app/en/tools/text-cleaner/) — Inspect hidden Unicode, spaces and line endings, then preview the exact changes you choose.
-
-## 한국어 도구 목록
-
-폴빌로(Folvilo)는 파일 업로드와 회원가입 없이 브라우저에서 PDF 합치기, 한글(HWP) 편집, 워드·엑셀·파워포인트 편집, 이미지 압축·변환을 할 수 있는 무료 도구입니다.
+## 전체 도구 (한국어)
 
 - [PDF 합치기](https://folvilo.vercel.app/ko/tools/merge-pdf/) — 여러 PDF를 원하는 순서로 하나로 묶으세요.
 - [PDF 분할·추출](https://folvilo.vercel.app/ko/tools/split-pdf/) — 필요한 페이지만 골라 새 PDF로 저장하세요.
@@ -189,20 +109,91 @@ Folvilo is a free collection of file tools that run entirely in your web browser
 - [글꼴 목록·미리보기](https://folvilo.vercel.app/ko/tools/font-catalog/) — 무료 글꼴 4종을 검색하고 직접 입력한 문구·로컬 TTF/OTF로 비교하세요.
 - [AI 텍스트 숨은 문자 정리](https://folvilo.vercel.app/ko/tools/text-cleaner/) — 어떤 출처의 텍스트든 숨은 유니코드·공백·줄바꿈을 검사하고 선택한 변경을 미리 확인하세요.
 
-## Guides
+## English
 
-- [How to make a photo 100KB or smaller](https://folvilo.vercel.app/en/blog/compress-photo-to-100kb/) — Fit a 20KB, 50KB, 100KB or custom image range, keep exact dimensions when required, and verify the downloaded bytes and receipt.
-- [Fix CSV encoding without losing leading zeros](https://folvilo.vercel.app/en/blog/csv-encoding-leading-zeros/) — Detect BOM-marked or valid UTF-8 text, select other encodings when needed, and preserve identifiers when importing CSV or TSV.
-- [Merge PDFs in the right order and check the result](https://folvilo.vercel.app/en/blog/merge-pdf-in-order/) — Arrange PDF files deliberately, confirm page counts and understand which document features a local merge does not preserve.
-- [Compress a scanned PDF while keeping searchable text](https://folvilo.vercel.app/en/blog/scanned-pdf-compression/) — Reduce supported embedded photos while keeping existing text, compare optional page rasterization, and check actual PDF size and readability.
-- [Convert PNG to JPG without a surprising background](https://folvilo.vercel.app/en/blog/png-to-jpg-white-background/) — See why transparent PNG areas become white in JPEG, choose the right output format and inspect edges after conversion.
-- [Remove image metadata: what stays visible](https://folvilo.vercel.app/en/blog/remove-image-metadata/) — Remove descriptive image metadata without re-encoding compressed pixels, preserve ICC color profiles, and understand orientation and privacy limits.
-- [Convert iPhone HEIC to JPG in your browser](https://folvilo.vercel.app/en/blog/heic-to-jpg-windows-office/) — Turn HEIC photos into standard JPG, PNG or WebP locally for Windows apps, forms and documents without uploading.
-- [Remove an image background in your browser](https://folvilo.vercel.app/en/blog/remove-image-background-browser/) — Cut out subjects locally with a browser AI model or color tolerance, compare before and after, and check edge quality.
-- [Open ZIP, RAR and 7Z archives safely](https://folvilo.vercel.app/en/blog/extract-archive-zip-rar-7z/) — Inspect archive contents and extract files locally in your browser without installing archive utilities.
-- [Reorder, rotate and delete PDF pages visually](https://folvilo.vercel.app/en/blog/organize-reorder-pdf-pages/) — Reorder PDF pages with thumbnails, retain bookmarks and links when keeping every page, and check the stricter limits for page removal.
-- [Remove hidden characters from copied or AI text](https://folvilo.vercel.app/en/blog/remove-hidden-characters-from-ai-text/) — Inspect zero-width characters and special spaces, preview changes, and clean text locally while preserving emoji and multilingual writing.
+Folvilo is a free, browser-based file toolkit: merge PDFs, edit Word/Excel/PowerPoint/HWP documents and convert images without uploading files. Website: https://folvilo.vercel.app/en/
 
-## About
+- [Merge PDF](https://folvilo.vercel.app/en/tools/merge-pdf/) — Bring several PDFs together, in your order.
+- [Split & extract PDF](https://folvilo.vercel.app/en/tools/split-pdf/) — Keep the pages you need.
+- [Rotate PDF](https://folvilo.vercel.app/en/tools/rotate-pdf/) — Make sideways pages easy to read again.
+- [Reorder PDF](https://folvilo.vercel.app/en/tools/organize-pdf/) — Put every page in the right place.
+- [Delete PDF pages](https://folvilo.vercel.app/en/tools/delete-pdf-pages/) — Remove blank pages and the bits you don’t need.
+- [Images to PDF](https://folvilo.vercel.app/en/tools/images-to-pdf/) — Turn photos and scans into one tidy document.
+- [PDF to images](https://folvilo.vercel.app/en/tools/pdf-to-images/) — Export each page as a crisp JPG or PNG.
+- [Compress scanned PDF](https://folvilo.vercel.app/en/tools/compress-pdf/) — Make image-heavy PDFs easier to send.
+- [Inspect PDF](https://folvilo.vercel.app/en/tools/pdf-info/) — See page sizes and document details at a glance.
+- [Watermark PDF](https://folvilo.vercel.app/en/tools/watermark-pdf/) — Add a light text watermark to every page.
+- [Number PDF pages](https://folvilo.vercel.app/en/tools/number-pdf-pages/) — Give long documents a little more order.
+- [Convert images](https://folvilo.vercel.app/en/tools/convert-images/) — Switch between JPG, PNG and WebP in a batch.
+- [Resize images](https://folvilo.vercel.app/en/tools/resize-images/) — The right dimensions for your next task.
+- [Compress images](https://folvilo.vercel.app/en/tools/compress-images/) — Lighter images, ready for your next email.
+- [Image to target size](https://folvilo.vercel.app/en/tools/image-to-size/) — Get under an upload limit without the guesswork.
+- [Crop images](https://folvilo.vercel.app/en/tools/crop-images/) — Keep the part that matters.
+- [Rotate & flip images](https://folvilo.vercel.app/en/tools/rotate-images/) — A fresh perspective in just a click.
+- [Remove image metadata](https://folvilo.vercel.app/en/tools/strip-image-metadata/) — Share the picture, without the hidden details.
+- [Inspect images](https://folvilo.vercel.app/en/tools/image-info/) — Check dimensions, format and file size.
+- [Convert spreadsheets](https://folvilo.vercel.app/en/tools/convert-table/) — Move between CSV, JSON and Excel with confidence.
+- [Fix CSV encoding](https://folvilo.vercel.app/en/tools/fix-csv/) — Readable text, whichever system it came from.
+- [Format JSON](https://folvilo.vercel.app/en/tools/json-format/) — Turn a wall of JSON into something readable.
+- [Create ZIP](https://folvilo.vercel.app/en/tools/create-zip/) — Bundle everything into one easy download.
+- [Extract ZIP](https://folvilo.vercel.app/en/tools/extract-zip/) — Open a ZIP and get straight to your files.
+- [Word to text](https://folvilo.vercel.app/en/tools/docx-to-text/) — Clean text from your Word document.
+- [HWPX to text](https://folvilo.vercel.app/en/tools/hwpx-to-text/) — Read Korean document text without installing an app.
+- [Open EML email](https://folvilo.vercel.app/en/tools/eml-viewer/) — Read an email export and save what you need.
+- [Make a QR code](https://folvilo.vercel.app/en/tools/qr-code/) — A useful little shortcut to a link or message.
+- [Tidy up text](https://folvilo.vercel.app/en/tools/text-case/) — Clean spacing or change the case in seconds.
+- [Edit PDF](https://folvilo.vercel.app/en/tools/edit-pdf/) — Rewrite text, add images, draw signatures and arrange PDF pages.
+- [Protect PDF](https://folvilo.vercel.app/en/tools/protect-pdf/) — Add and verify an AES-256 opening password.
+- [Unlock PDF](https://folvilo.vercel.app/en/tools/unlock-pdf/) — Remove encryption using a password you already know.
+- [Optimize PDF without rasterizing](https://folvilo.vercel.app/en/tools/optimize-pdf/) — Optimize PDF structure and optionally recompress supported photos while keeping selectable text.
+- [PDF to target KB](https://folvilo.vercel.app/en/tools/pdf-target-size/) — Use size presets or a custom byte range and verify the saved PDF.
+- [Inspect PDF fonts](https://folvilo.vercel.app/en/tools/pdf-font-check/) — Inspect font embedding, ToUnicode maps and Type 3 fonts.
+- [PDF text to Word](https://folvilo.vercel.app/en/tools/pdf-to-docx/) — Turn selectable PDF text into editable Word paragraphs.
+- [PDF text to Excel](https://folvilo.vercel.app/en/tools/pdf-to-xlsx/) — Group selectable text into rows and cells, one sheet per page.
+- [PDF to HWPX](https://folvilo.vercel.app/en/tools/pdf-to-hwpx/) — Reconstruct PDF content as a locally editable HWPX document.
+- [PDF to HWP](https://folvilo.vercel.app/en/tools/pdf-to-hwp/) — Create and reopen an editable binary HWP document locally.
+- [PDF vectors to DXF](https://folvilo.vercel.app/en/tools/pdf-to-dxf/) — Export native lines, curves and optional text as page-by-page DXF.
+- [Split PDF into ranges](https://folvilo.vercel.app/en/tools/split-pdf-ranges/) — Save each page group as its own PDF, including overlapping groups.
+- [More image formats](https://folvilo.vercel.app/en/tools/advanced-image-convert/) — Convert HEIC, BMP, GIF, TIFF and supported AVIF alongside your everyday images.
+- [HEIC to JPG, PNG or WebP](https://folvilo.vercel.app/en/tools/heic-convert/) — Decode HEIC locally with WebAssembly and download a standard image.
+- [Prepare a signature image](https://folvilo.vercel.app/en/tools/signature-image/) — Trim white margins, add padding, and verify exact dimensions and a byte range.
+- [Remove a solid-color background](https://folvilo.vercel.app/en/tools/remove-background-color/) — Make a chosen background color transparent, with an edge-connected mode.
+- [Photo metadata and source clues](https://folvilo.vercel.app/en/tools/photo-metadata/) — Read available EXIF, GPS, IPTC and XMP fields and calculate a local SHA-256 hash.
+- [Inspect and preview local fonts](https://folvilo.vercel.app/en/tools/font-inspector/) — Search names in your TTF/OTF files and export a vector preview of your text.
+- [Wi-Fi, contact and message QR](https://folvilo.vercel.app/en/tools/qr-form/) — Build static QR codes for Wi-Fi, vCard, email, SMS, links and text.
+- [QR poster maker](https://folvilo.vercel.app/en/tools/qr-poster/) — Create a printable QR sign with a title, instructions and your colors.
+- [Remove background on your device](https://folvilo.vercel.app/en/tools/remove-background/) — Estimate the main foreground with a local U²-Net-p model and export a transparent image.
+- [PSD image editor](https://folvilo.vercel.app/en/tools/psd-layer-tools/) — Edit images on a full canvas with layers, masks, text, brushes and undo; save PSD or export PNG/JPEG.
+- [Images to layered PSD](https://folvilo.vercel.app/en/tools/create-layered-psd/) — Place each selected image on its own raster layer in a real PSD document.
+- [Vector canvas editor](https://folvilo.vercel.app/en/tools/svg-editor/) — Draw and edit paths, shapes, text, layers and artboards; open SVG, PDF-compatible AI, EPS and PDF.
+- [Open ZIP, RAR, 7Z & TAR](https://folvilo.vercel.app/en/tools/extract-archive/) — List or extract archive contents and repack them as ZIP.
+- [HWP ↔ HWPX](https://folvilo.vercel.app/en/tools/hwp-convert/) — Convert Hangul documents and reopen the result to compare text.
+- [HWP / HWPX to PDF](https://folvilo.vercel.app/en/tools/hwp-pdf/) — Render Hangul document pages as a PDF in your browser.
+- [Extract HWP / HWPX text](https://folvilo.vercel.app/en/tools/hwp-text/) — Read document text without uploading the file.
+- [Repack HWP / HWPX](https://folvilo.vercel.app/en/tools/compress-hwp/) — Resave document structure and keep the original when it is smaller.
+- [Image OCR · five languages](https://folvilo.vercel.app/en/tools/multilingual-ocr/) — Extract text or create a searchable PDF with local language models.
+- [CAD & 3D viewer](https://folvilo.vercel.app/en/tools/cad-viewer/) — Explore drawings and solid 3D models in a full-window viewer with sheets, layers, zoom and selection.
+- [DWG / DXF to PDF](https://folvilo.vercel.app/en/tools/cad-to-pdf/) — Render supported 2D drawing sheets to PDF.
+- [Office document metadata](https://folvilo.vercel.app/en/tools/office-metadata/) — Inspect or clear DOCX, XLSX and PPTX document properties.
+- [Chat export viewer](https://folvilo.vercel.app/en/tools/chat-viewer/) — Read supported chat exports, filter messages and inspect participant activity.
+- [Photo report PDF](https://folvilo.vercel.app/en/tools/photo-report/) — Arrange ordered photos with captions on A4 report pages.
+- [Word document editor](https://folvilo.vercel.app/en/tools/edit-docx/) — Open or create DOCX documents, edit text, formatting, tables and local pictures, and save a new Word file.
+- [PowerPoint slide editor](https://folvilo.vercel.app/en/tools/edit-pptx/) — Edit PPTX on a slide canvas: change text and formatting, move objects, add pictures and tables, and arrange slides.
+- [Excel spreadsheet editor](https://folvilo.vercel.app/en/tools/edit-xlsx/) — Open or create XLSX workbooks and edit cells, formulas, styles, merged cells, rows, columns and sheets in a browser grid.
+- [Hangul HWP / HWPX editor](https://folvilo.vercel.app/en/tools/edit-hwp/) — Open or create Hangul documents, edit pages, text, formatting, tables and pictures, then download native HWP or HWPX.
+- [Ichitaro JTD editor](https://folvilo.vercel.app/en/tools/edit-jtd/) — Open or create JTD documents, edit text, styles and tables, and export JTD, DOCX, HTML, Markdown or TXT.
+- [DocuWorks XDW / XBD editor](https://folvilo.vercel.app/en/tools/edit-xdw/) — View pages, reorder/insert/delete/rotate pages, place annotations and date stamps, manage binders and export XDW or PDF.
+- [Read MSG email](https://folvilo.vercel.app/en/tools/msg-viewer/) — Read Outlook email text, search a batch and export embedded files.
+- [MSG to text PDF](https://folvilo.vercel.app/en/tools/msg-to-pdf/) — Make a searchable text report from supported Outlook emails.
+- [Read MBOX mailbox](https://folvilo.vercel.app/en/tools/mbox-viewer/) — Browse Gmail Takeout labels and mailbox messages; search and save selected mail.
+- [Read EMLX email](https://folvilo.vercel.app/en/tools/emlx-viewer/) — Browse Apple Mail files and folders, including EMLX inside ZIP.
+- [Read PST archive](https://folvilo.vercel.app/en/tools/pst-viewer/) — Browse Outlook PST folder trees, read messages and export selected mail.
+- [Read OST archive](https://folvilo.vercel.app/en/tools/ost-viewer/) — Browse supported Outlook OST cache folders and mail without signing in.
+- [Compact archive](https://folvilo.vercel.app/en/tools/compact-archive/) — Create an .fva archive, optionally encrypt its files and names, or list and extract a supported archive locally.
+- [Find a font from an image](https://folvilo.vercel.app/en/tools/image-font-finder/) — Compare a text image with four free fonts and your own TTF/OTF candidates, entirely on your device.
+- [Browse and preview fonts](https://folvilo.vercel.app/en/tools/font-catalog/) — Filter four free fonts, preview your own text, and add local TTF/OTF files to compare.
+- [AI text cleanup](https://folvilo.vercel.app/en/tools/text-cleaner/) — Inspect hidden Unicode, spaces and line endings, then preview the exact changes you choose.
 
-Folvilo is operated by SANDA. This repository is an information page only; the application source is not published here. Feedback and feature requests are welcome in [Issues](../../issues).
+## 운영
+
+폴빌로는 SANDA가 운영합니다. 이 저장소는 안내 페이지이며 애플리케이션 소스는 공개하지 않습니다. 오류 제보와 기능 요청은 [Issues](../../issues)에 남겨 주세요.
